@@ -17,14 +17,14 @@
 
 ```bash
 gcc "动态顺序表.c" -o seqlist.exe
-gcc "单向链表.c" -o linkedlist.exe
+gcc "单向链表.c" -o linkemain.exe
 ```
 
 双向链表是多文件项目，进 `DoubleList/` 目录编译：
 
 ```bash
 cd DoubleList
-gcc DoubleList.c main.c -o dlist.exe
+gcc DoubleList.c main.c -o main.exe
 ```
 
 (Windows 下用 MSYS2 的 mingw64 gcc 或 Dev-C++ 自带的 gcc 都可以；**路径里别带中文**,MSYS2 的 gcc 处理不了。)
