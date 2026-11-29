@@ -5,11 +5,13 @@
 ## 进度
 - [x] 顺序表（动态数组，包含扩容）
 - [x] 单链表（头插法、尾插法、插入、删除、查找、反转）
+- [x] 循环单链表(CircularSingleList/:初始化、尾插、删尾、遍历)
 - [x] 双向链表（DoubleList/：初始化、尾插、按位插入、按位删除、正序/逆序遍历）
 
 ## 目录
 - `动态顺序表.c` / `单向链表.c`：单文件,直接编译
 - `DoubleList/`：双向链表(`DoubleList.h` + `DoubleList.c` + `main.c`)
+- `CircularSingleList/`：循环单链表(`CircularSingleList.h` + `CircularSingleList.c` + `main.c`)
 
 ## 编译运行
 
@@ -17,7 +19,7 @@
 
 ```bash
 gcc "动态顺序表.c" -o seqlist.exe
-gcc "单向链表.c" -o linkemain.exe
+gcc "单向链表.c" -o linkedlist.exe
 ```
 
 双向链表是多文件项目，进 `DoubleList/` 目录编译：
@@ -25,6 +27,13 @@ gcc "单向链表.c" -o linkemain.exe
 ```bash
 cd DoubleList
 gcc DoubleList.c main.c -o main.exe
+```
+
+循环单链表同理：
+
+```bash
+cd CircularSingleList
+gcc CircularSingleList.c main.c -o main.exe
 ```
 
 (Windows 下用 MSYS2 的 mingw64 gcc 或 Dev-C++ 自带的 gcc 都可以；**路径里别带中文**,MSYS2 的 gcc 处理不了。)
