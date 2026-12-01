@@ -9,9 +9,10 @@
 - [x] 双向链表（DoubleList/：初始化、尾插、按位插入、按位删除、正序/逆序遍历）
 - [x] 约瑟夫环（Josephus/：建环、出列模拟）
 - [x] 顺序栈（Stack.c：初始化、入栈、出栈）
+- [x] 循环队列（Queue.c：判空、判满、入队、出队）
 
 ## 目录
-- `动态顺序表.c` / `单向链表.c` / `Stack.c`：单文件,直接编译
+- `动态顺序表.c` / `单向链表.c` / `Stack.c` / `Queue.c`：单文件,直接编译
 - `DoubleList/`：双向链表(`DoubleList.h` + `DoubleList.c` + `main.c`)
 - `CircularSingleList/`：循环单链表(`CircularSingleList.h` + `CircularSingleList.c` + `main.c`)
 - `Josephus/`：约瑟夫环(`Josephus.h` + `Josephus.c` + `main.c`)
@@ -24,6 +25,7 @@
 gcc "动态顺序表.c" -o seqlist.exe
 gcc "单向链表.c" -o linkedlist.exe
 gcc Stack.c -o stack.exe
+gcc Queue.c -o queue.exe
 ```
 
 多文件项目，进各自目录编译：
