@@ -12,7 +12,7 @@
 - [x] 循环队列（Queue.c：判空、判满、入队、出队）
 
 ## 目录
-- `动态顺序表.c` / `单向链表.c` / `Stack.c` / `Queue.c`：单文件,直接编译
+- `SeqList.c` / `LinkedList.c` / `Stack.c` / `Queue.c`：单文件,直接编译
 - `DoubleList/`：双向链表(`DoubleList.h` + `DoubleList.c` + `main.c`)
 - `CircularSingleList/`：循环单链表(`CircularSingleList.h` + `CircularSingleList.c` + `main.c`)
 - `Josephus/`：约瑟夫环(`Josephus.h` + `Josephus.c` + `main.c`)
@@ -22,8 +22,8 @@
 每个 .c 文件都是独立的单文件程序，用 Dev-C++ 直接打开运行即可；命令行编译：
 
 ```bash
-gcc "动态顺序表.c" -o seqlist.exe
-gcc "单向链表.c" -o linkedlist.exe
+gcc SeqList.c -o seqlist.exe
+gcc LinkedList.c -o linkedlist.exe
 gcc Stack.c -o stack.exe
 gcc Queue.c -o queue.exe
 ```
