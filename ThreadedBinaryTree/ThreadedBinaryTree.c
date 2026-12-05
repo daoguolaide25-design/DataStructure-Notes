@@ -33,9 +33,9 @@ void CreateInThread(ThreadTree T)
     if(T != NULL)
     {
         InThread(T);
-        if(pre->right = NULL)
+        if(pre->right == NULL)   // 最后处理中序最后一个结点
         {
-            pre->rtag = 1;
+            pre->rtag  = 1;
             pre->right = NULL;
         }
     }
@@ -44,7 +44,7 @@ void CreateInThread(ThreadTree T)
 ThreadNode *FirstNode(ThreadNode *p)
 {
     while(p != NULL && p->ltag == 0)
-    p = p->left;
+        p = p->left;
 
     return p;
 }
@@ -59,12 +59,12 @@ ThreadNode *NextNode(ThreadNode *p)
 
 void InOrderTraverse(ThreadTree T)
 {
-    if (T == NULL)  false;
+    if (T == NULL)  return;
 
     ThreadNode *p = FirstNode(T);
     while(p != NULL)
     {
-        printf("%d", p->data);
+        printf("%d ", p->data);
         p = NextNode(p);
     }
     printf("\n");
@@ -74,7 +74,7 @@ void PrintTree(ThreadTree T)
 {
     if(T == NULL)   return;
 
-    printf("%d", T->data);
+    printf("%d ", T->data);
     if(T->ltag == 0)    PrintTree(T->left);
-    if(T->ltag == 0)    PrintTree(T->right);
+    if(T->rtag == 0)    PrintTree(T->right);
 }
